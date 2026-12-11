@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="SHAURYALOK UPADHYAY, software developer. Full-stack web applications, AI agents, and Evidence Desk, a local policy search project.">
+<meta name="theme-color" content="#101411">
+<meta property="og:title" content="SHAURYALOK UPADHYAY · Software developer">
+<meta property="og:description" content="Projects and engineering notes on full-stack software and applied AI.">
+<title>SHAURYALOK UPADHYAY · Software developer</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<script src="demo.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="bar wrap">
+<a class="identity" href="#main" aria-label="Portfolio home"><span class="logo" aria-hidden="true">SU</span><span>Engineering portfolio</span></a>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="https://github.com/versko1">GitHub ↗</a></nav>
+</header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="name">
+<p class="kicker"><span class="dot"></span> SOFTWARE DEVELOPER · FULL-STACK + APPLIED AI</p>
+<h1 id="name">SHAURYALOK<br>UPADHYAY<span class="period">.</span></h1>
+<p class="lead">I build web applications and AI tools. I’m especially interested in how to make their answers easier to check.</p>
+<div class="links"><a class="pill primary" href="#work">See my work <span aria-hidden="true">↓</span></a><a class="pill" href="https://github.com/versko1">GitHub <span aria-hidden="true">↗</span></a></div>
+</section>
+<section class="work wrap" id="work" aria-labelledby="work-title">
+<div class="section-line"><p class="kicker">01 / SELECTED WORK</p><span>DEC 2026</span></div>
+<article class="project">
+<div class="project-text">
+<p class="tag">PYTHON / SQLITE / INFORMATION RETRIEVAL</p>
+<h2 id="work-title">Evidence Desk</h2>
+<p>A local policy search tool that can answer for a date in the past. It quotes the policy in force on that date and refuses when the documents don’t support an answer.</p>
+<p class="detail">The hard part was keeping a newer revision from answering an older question. The project filters by effective date before choosing the answer, then checks how well the passage matches the question.</p>
+<ul class="stats" aria-label="Results on the included synthetic tests"><li><strong>11</strong> unit tests passed</li><li><strong>9/9</strong> correct cited answers</li><li><strong>5/5</strong> correct refusals</li></ul>
+<p class="fine">Results on 14 synthetic questions. Not a production benchmark.</p>
+<div class="repo-links"><a href="https://github.com/versko1/evidence-desk">Source &amp; README ↗</a><a href="https://github.com/versko1/evidence-desk/tree/main/tests">Tests ↗</a></div>
+</div>
+<figure class="terminal" aria-labelledby="demo-title">
+<div class="terminal-top"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><figcaption id="demo-title">evidence-desk / recorded CLI output</figcaption></div>
+<div class="terminal-body">
+<p class="prompt"><span aria-hidden="true">$</span> evidence_desk ask <span>--as-of <b id="date">2025-06-30</b></span></p>
+<p class="question">What is the travel expense receipt threshold?</p>
+<div class="demo-buttons" aria-label="Choose a recorded example">
+<button type="button" data-example="before" aria-pressed="true">Jun 30</button>
+<button type="button" data-example="after" aria-pressed="false">Jul 1</button>
+<button type="button" data-example="unknown" aria-pressed="false">No evidence</button>
+</div>
+<div class="demo-result" aria-live="polite">
+<p id="example-answer">A travel expense receipt is required for claims of 30 credits or more.</p>
+<p class="citation" id="example-source">travel-expense · 2025-01-01 · receipt-threshold</p>
+</div>
+<noscript><p class="fine">The July 1 threshold is 50 credits. The project refuses to answer about dental coverage.</p></noscript>
+</div>
+</figure>
+</article>
+</section>
+<section id="about" class="about wrap" aria-labelledby="about-title">
+<div class="section-line"><p class="kicker">02 / BACKGROUND</p></div>
+<div class="about-grid"><h2 id="about-title">What I work on</h2><div><p>At Absurd Technologies, I work on client web applications using React, Node.js, Express and MongoDB. I also work on AI agents and study computer science and engineering.</p><p>My portfolio is where I test ideas on a small scale and write down what worked, what broke, and what I’d try next.</p></div></div>
+</section>
+</main>
+<footer class="wrap foot"><span>SHAURYALOK UPADHYAY</span><a href="https://github.com/versko1">Find me on GitHub ↗</a></footer>
+</body>
+</html>
