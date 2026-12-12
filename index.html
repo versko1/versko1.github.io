@@ -3,84 +3,127 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="SHAURYALOK UPADHYAY, software developer. Software development, team leadership, and writing.">
 <meta name="theme-color" content="#000000">
-<meta property="og:title" content="SHAURYALOK UPADHYAY · Software developer">
-<meta property="og:description" content="Projects and engineering notes on full-stack software and applied AI.">
-<title>SHAURYALOK UPADHYAY · Software developer</title>
-<link rel="stylesheet" href="styles.css">
+<meta name="description" content="Shauryalok Upadhyay, software developer and author. Projects, work, writing, and a life off the screen.">
+<meta property="og:title" content="Shauryalok Upadhyay · Software Developer & Author">
+<meta property="og:description" content="A personal index of projects, work, writing and interests.">
+<title>Shauryalok Upadhyay · Software Developer &amp; Author</title>
+<link rel="stylesheet" href="styles.css?v=20261212-index">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
+<script src="navigation.js" defer></script>
 <script src="demo.js" defer></script>
 </head>
 <body>
-<a href="#main" class="skip">Skip to content</a>
-<header class="bar wrap">
-<a class="identity" href="#main" aria-label="Portfolio home"><span class="logo" aria-hidden="true">SU</span><span>Engineering portfolio</span></a>
-<nav aria-label="Main"><a href="#work">Work</a><a href="#about">Experience</a><a href="#writing">Writing</a><a href="https://github.com/versko1">GitHub ↗</a></nav>
+<a class="skip" href="#main">Skip to content</a>
+<div class="frame">
+<header class="masthead">
+<a href="#home" data-view="home" class="wordmark" aria-label="Portfolio home">SU<span>.</span></a>
+<p>PERSONAL INDEX</p>
+<a class="external" href="https://github.com/versko1">GitHub <span aria-hidden="true">↗</span></a>
 </header>
-<main id="main">
-<section class="hero wrap" aria-labelledby="name">
-<p class="kicker">SOFTWARE DEVELOPER / AUTHOR</p>
-<h1 id="name">SHAURYALOK<br>UPADHYAY<span class="period">.</span></h1>
-<p class="lead">I build web apps and AI agents. I’m also the author of <em>The Question That Refuses Every Answer</em>.</p>
-<div class="links"><a class="pill primary" href="#work">See my work <span aria-hidden="true">↓</span></a><a class="pill" href="https://github.com/versko1">GitHub <span aria-hidden="true">↗</span></a></div>
+<main id="main" tabindex="-1">
+<section id="home" class="view home" aria-labelledby="name">
+<div class="intro">
+<h1 id="name" data-focus tabindex="-1"><span>Shauryalok</span><span>Upadhyay<span class="dot">.</span></span></h1>
+<p class="role">Software Developer <span>&amp;</span> Author</p>
+<div class="interests" aria-label="A few things I’m into">
+<a href="#running" data-view="running"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="12" cy="3" r="1.4"/><path d="m3 8 4-2 4 1 2 3 3 .3M11 7l-2 5 4 2 1 3m-5-5-3 4-3 1"/></svg>Running</a>
+<a href="#reading" data-view="reading"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 5c-2-2-5-2-8-1v11c3-1 6-1 8 1 2-2 5-2 8-1V4c-3-1-6-1-8 1zm0 0v11"/></svg>Reading</a>
+<a href="#writing" data-view="writing"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 13 9-9 3 3-9 9-4 1 1-4zm7-7 3 3"/></svg>Writing</a>
+<a href="#music" data-view="music"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 14V5l8-2v9M8 8l8-2"/><ellipse cx="6" cy="14" rx="2" ry="1.7"/><ellipse cx="14" cy="12" rx="2" ry="1.7"/></svg>House music</a>
+</div>
+</div>
+<nav class="directory" aria-labelledby="index-title">
+<p id="index-title" class="eyebrow">Pick a place to start</p>
+<a class="dir-row work-tone" href="#work" data-view="work"><span class="num">01</span><span class="label">Projects</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="dir-row career-tone" href="#about" data-view="about"><span class="num">02</span><span class="label">Experience</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="dir-row book-tone" href="#writing" data-view="writing"><span class="num">03</span><span class="label">Writing</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="dir-row life-tone" href="#life" data-view="life"><span class="num">04</span><span class="label">Off the clock</span><span class="arrow" aria-hidden="true">↗</span></a>
+</nav>
 </section>
-<section class="work wrap" id="work" aria-labelledby="work-title">
-<div class="section-line"><p class="kicker">01 / SELECTED WORK</p><span>DEC 2026</span></div>
-<article class="project">
-<div class="project-text">
-<p class="tag">PYTHON / SQLITE / INFORMATION RETRIEVAL</p>
-<h2 id="work-title">Evidence Desk</h2>
-<p>A local policy search tool that can answer for a date in the past. It quotes the policy in force on that date and refuses when the documents don’t support an answer.</p>
-<p class="detail">The hard part was keeping a newer revision from answering an older question. The project filters by effective date before choosing the answer, then checks how well the passage matches the question.</p>
-<ul class="stats" aria-label="Results on the included synthetic tests"><li><strong>11</strong> unit tests passed</li><li><strong>9/9</strong> correct cited answers</li><li><strong>5/5</strong> correct refusals</li></ul>
-<p class="fine">Results on 14 synthetic questions. Not a production benchmark.</p>
-<div class="repo-links"><a href="https://versko1.github.io/evidence-desk/">Open the app ↗</a><a href="https://github.com/versko1/evidence-desk">Source &amp; README ↗</a><a href="https://github.com/versko1/evidence-desk/tree/main/tests">Tests ↗</a></div>
+<section id="work" class="view work-tone menu" aria-labelledby="work-title">
+<a class="back" href="#home" data-view="home">← Index</a>
+<p class="eyebrow section-num">01 / Selected work</p><h2 id="work-title" data-focus tabindex="-1">Projects.</h2>
+<div class="records">
+<a class="record" href="#evidence-desk" data-view="evidence-desk"><span><strong>Evidence Desk</strong><small>Search a handbook as it stood on a particular date.</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="record" href="#video-workflow" data-view="video-workflow"><span><strong>Versko Video Workflow</strong><small>An offline tool to plan, animate, and finish short films.</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+</div>
+</section>
+<section id="evidence-desk" class="view work-tone detail" aria-labelledby="evidence-title">
+<a class="back" href="#work" data-view="work">← Projects</a>
+<p class="eyebrow section-num">01 / Selected work</p>
+<div class="detail-grid">
+<div>
+<h2 id="evidence-title" data-focus tabindex="-1">Evidence Desk.</h2>
+<p>Ask a handbook what the rule was on a date in the past. Evidence Desk quotes the revision that was in force, or says it doesn’t know.</p>
+<p>The key decision was to filter by effective date <em>before</em> ranking passages. On 14 synthetic questions, it returned nine expected citations and declined the other five.</p>
+<div class="inline-links"><a href="https://versko1.github.io/evidence-desk/">Open the app ↗</a><a href="https://github.com/versko1/evidence-desk">Source ↗</a><a href="https://github.com/versko1/evidence-desk/tree/main/tests">Tests ↗</a></div>
 </div>
 <figure class="terminal" aria-labelledby="demo-title">
-<div class="terminal-top"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><figcaption id="demo-title">evidence-desk / recorded CLI output</figcaption></div>
-<div class="terminal-body">
-<p class="prompt"><span aria-hidden="true">$</span> evidence_desk ask <span>--as-of <b id="date">2025-06-30</b></span></p>
+<figcaption id="demo-title">Evidence Desk / recorded examples</figcaption>
+<p class="prompt">Date: <b id="date">2025-06-30</b></p>
 <p class="question">What is the travel expense receipt threshold?</p>
 <div class="demo-buttons" aria-label="Choose a recorded example">
 <button type="button" data-example="before" aria-pressed="true">Jun 30</button>
 <button type="button" data-example="after" aria-pressed="false">Jul 1</button>
 <button type="button" data-example="unknown" aria-pressed="false">No evidence</button>
 </div>
-<div class="demo-result" aria-live="polite">
-<p id="example-answer">A travel expense receipt is required for claims of 30 credits or more.</p>
-<p class="citation" id="example-source">travel-expense · 2025-01-01 · receipt-threshold</p>
-</div>
-<noscript><p class="fine">The July 1 threshold is 50 credits. The project refuses to answer about dental coverage.</p></noscript>
-</div>
+<div aria-live="polite"><p id="example-answer">A travel expense receipt is required for claims of 30 credits or more.</p><p class="citation" id="example-source">travel-expense · 2025-01-01 · receipt-threshold</p></div>
+<noscript><p class="citation">On July 1 the threshold is 50 credits. The example about dental coverage returns no answer.</p></noscript>
 </figure>
-</article>
-</section>
-<section id="about" class="about wrap" aria-labelledby="about-title">
-<div class="section-line"><p class="kicker">02 / EXPERIENCE &amp; LEADERSHIP</p></div>
-<div class="section-heading"><h2 id="about-title">Work and leadership</h2></div>
-<div class="career-grid">
-<article class="career-card">
-<p class="career-kicker">SOFTWARE DEVELOPMENT</p>
-<h3>Absurd Technologies</h3>
-<p>I’m on the core technology team, building client web apps with React, Node.js, Express and MongoDB. I also build AI agents for the team’s AI services.</p>
-</article>
-<article class="career-card leadership">
-<p class="career-kicker">TEAM LEADERSHIP</p>
-<h3>Building AI2U</h3>
-<p>I’m building AI2U to help businesses automate tasks like quote intake, service reporting, and document review.</p>
-</article>
 </div>
-<p class="study">B.Tech in Computer Science and Engineering, in progress.</p>
 </section>
-<section id="writing" class="writing wrap" aria-labelledby="writing-title">
-<div class="section-line"><p class="kicker">03 / WRITING</p></div>
-<div class="book-row">
-<div class="book-label"><p class="career-kicker">PUBLISHED BOOK</p><p>Shauryalok Upadhyay</p></div>
-<h2 id="writing-title"><cite>The Question That Refuses Every Answer</cite></h2>
+<section id="video-workflow" class="view work-tone detail" aria-labelledby="video-title">
+<a class="back" href="#work" data-view="work">← Projects</a>
+<p class="eyebrow section-num">01 / Selected work</p>
+<h2 id="video-title" data-focus tabindex="-1">Versko Video<br>Workflow.</h2>
+<p>An open-source toolkit for going from a storyboard to an animated short. It renders 3D with Blender and brings the sound, captions, and pictures together with FFmpeg.</p>
+<p>The sample film, <em>The Last Train</em>, shows a mechanical porter, sliding train doors, and a passenger that shouldn’t be there. It runs locally, with no API key.</p>
+<div class="inline-links"><a href="https://github.com/versko1/versko-video-workflow/blob/main/examples/last-train/film.mp4">Watch The Last Train ↗</a><a href="https://github.com/versko1/versko-video-workflow">Source and setup ↗</a></div>
+</section>
+<section id="about" class="view career-tone menu" aria-labelledby="about-title">
+<a class="back" href="#home" data-view="home">← Index</a>
+<p class="eyebrow section-num">02 / Experience</p><h2 id="about-title" data-focus tabindex="-1">Work.</h2>
+<div class="records">
+<article class="entry"><h3>Absurd Technologies</h3><p>I build client web apps with React, Node.js, Express, and MongoDB, and work on AI agents for the team’s services.</p></article>
+<article class="entry"><h3>Building AI2U</h3><p>I’m building a software and AI company around work businesses still do by hand, like quote intake, service reporting, and document review.</p></article>
 </div>
+<p class="note">B.Tech in Computer Science and Engineering, in progress.</p>
+</section>
+<section id="writing" class="view book-tone detail" aria-labelledby="writing-title">
+<a class="back" href="#home" data-view="home">← Index</a>
+<p class="eyebrow section-num">03 / Writing</p>
+<h2 id="writing-title" data-focus tabindex="-1">Writing.</h2>
+<div class="book"><p class="eyebrow">Published book</p><h3><cite>The Question That Refuses Every Answer</cite></h3><p>Shauryalok Upadhyay</p></div>
+</section>
+<section id="life" class="view life-tone menu" aria-labelledby="life-title">
+<a class="back" href="#home" data-view="home">← Index</a>
+<p class="eyebrow section-num">04 / Personal</p><h2 id="life-title" data-focus tabindex="-1">Off the clock.</h2>
+<div class="records">
+<a class="record" href="#running" data-view="running"><span><strong>Running</strong><small>Time away from the screen.</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="record" href="#reading" data-view="reading"><span><strong>Reading</strong><small>Ideas I like turning over.</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="record" href="#music" data-view="music"><span><strong>Making house music</strong><small>Learning the craft one loop at a time.</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+</div>
+</section>
+<section id="running" class="view life-tone detail" aria-labelledby="running-title">
+<a class="back" href="#life" data-view="life">← Off the clock</a>
+<p class="eyebrow section-num">04 / Personal</p><h2 id="running-title" data-focus tabindex="-1">Running.</h2>
+<p>I like to get out for a run when I’ve spent too long at a screen.</p>
+</section>
+<section id="reading" class="view life-tone detail" aria-labelledby="reading-title">
+<a class="back" href="#life" data-view="life">← Off the clock</a>
+<p class="eyebrow section-num">04 / Personal</p><h2 id="reading-title" data-focus tabindex="-1">Reading.</h2>
+<p>I’m drawn to books and ideas that make a familiar question feel strange again.</p>
+<a class="text-link" href="#writing" data-view="writing">See my writing ↗</a>
+</section>
+<section id="music" class="view life-tone detail" aria-labelledby="music-title">
+<a class="back" href="#life" data-view="life">← Off the clock</a>
+<p class="eyebrow section-num">04 / Personal</p><h2 id="music-title" data-focus tabindex="-1">House music.</h2>
+<p>I’m learning to produce house, starting with drums, bass, and the moment a four-bar loop makes you want to move.</p>
+<p class="note">On repeat for inspiration: Prospa, RÜFÜS DU SOL, and Daft Punk.</p>
 </section>
 </main>
-<footer class="wrap foot"><span>SHAURYALOK UPADHYAY</span><a href="https://github.com/versko1">Find me on GitHub ↗</a></footer>
+<footer class="footer"><span>Shauryalok Upadhyay</span><a href="#home" data-view="home">Back to index <span aria-hidden="true">↑</span></a></footer>
+</div>
 </body>
 </html>
