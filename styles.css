@@ -106,3 +106,6 @@ h3{font:normal 1.73rem/1.15 var(--serif);letter-spacing:-.027em;margin:0 0 8px}
   .view:not(.home){padding:34px 0 2.5rem}
   .back{margin-bottom:28px}.footer{padding:13px 0}
 }
+
+.arrow,.out-icon{display:inline-block;width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.out-icon{vertical-align:-.15em}
